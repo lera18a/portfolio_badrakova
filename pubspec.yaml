@@ -36,6 +36,7 @@ dependencies:
   # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons: ^1.0.8
   intl: ^0.20.3
+  auto_route: ^11.2.0
 
 dev_dependencies:
   flutter_test:
@@ -47,6 +48,8 @@ dev_dependencies:
   # package. See that file for information about deactivating specific lint
   # rules and activating additional ones.
   flutter_lints: ^6.0.0
+  auto_route_generator: ^10.7.0
+  build_runner: ^2.16.2
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
@@ -77,19 +80,15 @@ flutter:
   fonts:
     - family: Inter
       fonts:
-        - asset: assets/fonts/Inter-Regular.ttf
-        - asset: assets/fonts/Inter-Italic.ttf
+        - asset: assets/fonts/Inter_18pt-Regular.ttf
+        - asset: assets/fonts/Inter_18pt-Italic.ttf
           style: italic
-        - asset: assets/fonts/Inter-SemiBold.ttf
+        - asset: assets/fonts/Inter_18pt-SemiBold.ttf
           weight: 600
-        - asset: assets/fonts/Inter-SemiBoldItalic.ttf
-          weight: 600
-          style: italic
-        - asset: assets/fonts/Inter-Bold.ttf
+        - asset: assets/fonts/Inter_18pt-Bold.ttf
           weight: 700
-        - asset: assets/fonts/Inter-BoldItalic.ttf
+        - asset: assets/fonts/Inter_18pt-BoldItalic.ttf
           weight: 700
           style: italic
-  #
   # For details regarding fonts from package dependencies,
   # see https://flutter.dev/to/font-from-package
