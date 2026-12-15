@@ -1,0 +1,9 @@
+{
+  "@@locale": "en",
+  "hudTabHome": "01.HOME",
+  "hudTabProjects": "02.WORKS",
+  "hudTabAbout": "03.PROFILE",
+  "hudTabContact": "04.UPLINK",
+  "hudStatusOpenToOffer": "OPEN TO OFFER",
+  "hudClockZone": "MSK / UTC+3"
+}

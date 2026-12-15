@@ -1,0 +1,27 @@
+{
+  "@@locale": "ru",
+  "hudTabHome": "01.ГЛАВНАЯ",
+  "@hudTabHome": {
+    "description": "Подпись вкладки Home в верхней HUD-панели"
+  },
+  "hudTabProjects": "02.КЕЙСЫ",
+  "@hudTabProjects": {
+    "description": "Подпись вкладки Projects в верхней HUD-панели"
+  },
+  "hudTabAbout": "03.ПРОФИЛЬ",
+  "@hudTabAbout": {
+    "description": "Подпись вкладки About в верхней HUD-панели"
+  },
+  "hudTabContact": "04.UPLINK",
+  "@hudTabContact": {
+    "description": "Подпись вкладки Contact в верхней HUD-панели"
+  },
+  "hudStatusOpenToOffer": "OPEN TO OFFER",
+  "@hudStatusOpenToOffer": {
+    "description": "Статус в верхней HUD-панели"
+  },
+  "hudClockZone": "MSK / UTC+3",
+  "@hudClockZone": {
+    "description": "Подпись часового пояса под часами"
+  }
+}
