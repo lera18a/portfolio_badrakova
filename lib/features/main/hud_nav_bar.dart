@@ -7,7 +7,7 @@ final class HudNavBar extends StatelessWidget {
   final int currentIndex;
   final ValueChanged<int> onTap;
 
-  static const _items = ['ГЛАВНАЯ', 'КЕЙСЫ', 'ПРОФИЛЬ', 'UPLINK'];
+  static const _items = ['01.ГЛАВНАЯ', '02.КЕЙСЫ', '03.ПРОФИЛЬ', '04.UPLINK'];
 
   @override
   Widget build(BuildContext context) {
