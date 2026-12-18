@@ -29,6 +29,8 @@ final class AppConfig {
 
   static const String appName = 'BADRAKOVA // DEV';
   static const String buildLabel = 'PORTFOLIO_OS v2.077';
+  static const String ownerLastName = 'BADRAKOVA';
+  static const String ownerFirstName = 'ВАЛЕРИЯ';
   static const String githubHandle = 'lera18a';
   static const String telegramHandle = '@badrakova_13';
 
